@@ -1,17 +1,31 @@
-# AALAS QURAN — ASHKANSAMAN
+# AALAS QURAN — قورئانی پیرۆز (Android App)
 
-**[⬇ دابەزاندنی کۆتا APK بۆ Android](https://github.com/samanismailfx-ai/AALAS-QURAN-APK/releases/latest/download/AALAS-QURAN.apk)**
+**AALAS QURAN (ASHKANSAMAN)** — ئەپڵیکەیشنێکی خۆڕایی، بێ ڕیکلام، بێ هەژمار و ئۆفلاینی قورئانی پیرۆز بۆ ئەندرۆید، بە تەفسیری کوردی (سۆرانی)، کاتەکانی بانگ، قیبلە، دەنگی قارییەکان و دیزاینێکی ناوازە.
 
-**[Download latest Android APK](https://github.com/samanismailfx-ai/AALAS-QURAN-APK/releases/latest/download/AALAS-QURAN.apk)** · [Latest release / کۆتا وەشان](https://github.com/samanismailfx-ai/AALAS-QURAN-APK/releases/latest) · [Version history / ئەرشیفی وەشانەکان](https://github.com/samanismailfx-ai/AALAS-QURAN-APK/releases)
+## داگرتنی ڕاستەوخۆ (Direct APK Download)
 
-- وەشانی 1.1.0 بەخۆڕایی، بۆ Android 7.0 یان نوێتر؛ لە Google Play بڵاو نەکراوەتەوە.
-- دەقی عوسمانی قورئان بەبێ ئینتەرنێت، ١١٤ سوورەت و ٦٢٣٦ ئایەت، کوردیی سۆرانی و ئینگلیزی.
-- ڕووکاری نوێ، ناوبەری سوورەت و جوزء و لاپەڕە، گەڕان بۆ ئایەت، ژمێرەری تەسبیح، پلانی خەتمە، دوعا و هاوبەشکردن.
-- پشکنینی فنی لە Android 15 emulator سەرکەوتووە؛ پشکنینی سەربەخۆی ئایینی و هەموو تایبەتمەندییەکان لە مۆبایلی ڕاستەقینە هێشتا تەواو نییە.
-- APK ـەکە هەمان کلیلی واژۆی 1.0.0 بەکاردەهێنێت. بۆ ئاپدەیت، پێویست بە سڕینەوەی وەشانی کۆن نییە.
+- **پەڕەی فەرمی ئەپەکە:** [https://samanismailfx-ai.github.io/AALAS-QURAN-APK/](https://samanismailfx-ai.github.io/AALAS-QURAN-APK/)
+- **داگرتنی کۆتا وەشانی AALAS-QURAN.apk (v2.4.0):** [https://github.com/samanismailfx-ai/AALAS-QURAN-APK/releases/latest/download/AALAS-QURAN.apk](https://github.com/samanismailfx-ai/AALAS-QURAN-APK/releases/latest/download/AALAS-QURAN.apk)
+- **هەموو وەشانەکان (All Releases):** [https://github.com/samanismailfx-ai/AALAS-QURAN-APK/releases](https://github.com/samanismailfx-ai/AALAS-QURAN-APK/releases)
 
-This is the official binary distribution repository, not the app source repository. See the [release notes](https://github.com/samanismailfx-ai/AALAS-QURAN-APK/releases/latest) for validation scope, attribution, limitations and privacy.
+## تایبەتمەندییە سەرەکییەکان
 
-**Verified 1.1.0 APK** (14,566,250 bytes) SHA-256: `aa7f65b5bfbcacedf9af588412b94e9b95d60a594813d54cf1dab8d1e5fbea1c`.
+- قورئانی تەواو (١١٤ سوورەت / ٦٢٣٦ ئایەت) بە ڕەسمی عوسمانی و فۆنتی **Amiri Quran** — ١٠٠٪ ئۆفلاین.
+- تەفسیری کوردیی سۆرانی (محمد ساڵح بامۆکی) لەگەڵ لیستی هەموو ١١٤ سوورەتەکە و داگرتنی ئۆفلاین بە یەک کلیک.
+- دەنگی ٩ قاریی ناسراو لەگەڵ قارییە کوردەکان.
+- کاتەکانی بانگ بۆ ٢٠ شاری کوردستان + دیاریکردنی خۆکاری شوێن بە GPS.
+- قیبلەنما، تەسبیحی دیجیتاڵ، خەتمە، دوعا و زیکرەکان، فەرموودە، سیرەی پێغەمبەر ﷺ و ٩٩ ناوی خوای گەورە.
+- نۆتیفیکەیشنی خۆکار لە کاتی گرێدان بە ئینتەرنێت بۆ ئاگادارکردنەوەی وەشان و گۆڕانکارییە نوێیەکان.
+- خۆڕایی، بێ ڕیکلام، بێ دروستکردنی هەژمار و بێ کۆکردنەوەی زانیاریی کەسی.
 
-For future updates, keep the release asset filename **AALAS-QURAN.apk** so the latest direct download link stays unchanged.
+## چۆنیەتی دامەزراندن
+
+1. فایلی `AALAS-QURAN.apk` دابەزێنە.
+2. فایلەکە بکەرەوە و ئەگەر ئەندرۆید داوای مۆڵەتی کرد، **Install unknown apps** چالاک بکە.
+3. کلیک لە **Install** بکە و چێژ لە خوێندنەوەی قورئانی پیرۆز وەربگرە.
+
+---
+
+**Owner:** ASHKANSAMAN  
+**Package:** `com.ashkansaman.aalasquran`  
+**Latest Version:** `v2.4.0` (`versionCode 9`) · Android 7.0+

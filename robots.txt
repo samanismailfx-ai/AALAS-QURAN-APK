@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samanismailfx-ai.github.io/AALAS-QURAN-APK/sitemap.xml
